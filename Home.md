@@ -1,4 +1,4 @@
-Welcome to the TVerRec wiki!
+![Logo](https://raw.githubusercontent.com/dongaba/TVerRec/master/img/TVerRec-Logo-Low.png)
 
 ## TVerRec とは
 
