@@ -73,3 +73,5 @@ TVerRec は、テレビ番組配信サイト TVer ( ティーバー <https://tve
 
 - 個別ダウンロード
   - また、番組を 1 本ずつ指定してダウンロードすることもできます。
+
+詳細な使い方については[こちらのページ](https://github.com/dongaba/TVerRec/wiki/TVerRec%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)を参照してください。
