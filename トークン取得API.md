@@ -20,6 +20,14 @@ https://platform-api.tver.jp/v2/api/platform_users/browser/create
 
 特に設定不要
 
+## サンプルコード
+
+	$headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
+	$headers.Add("Content-Type", "application/x-www-form-urlencoded")
+	$body = "device_type=pc"
+	$response = Invoke-RestMethod 'https://platform-api.tver.jp/v2/api/platform_users/browser/create' -Method 'POST' -Headers $headers -Body $body
+	$response | ConvertTo-Json
+
 ## レスポンス
 
 <details>

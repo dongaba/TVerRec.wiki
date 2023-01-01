@@ -24,6 +24,13 @@ https://platform-api.tver.jp/service/api/v1/callHome
 | platform_uid     | {platform_uid}   | トークン取得 API で取得した UID     |
 | toplatform_token | {platform_token} | トークン取得 API で取得したトークン |
 
+## サンプルコード
+
+    $headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
+    $headers.Add("x-tver-platform-type", " web")
+    $response = Invoke-RestMethod 'https://platform-api.tver.jp/service/api/v1/callHome?platform_uid=5b3034c6449346daaa3112fcf92df4e72dbd&platform_token=rle64rofqhhcue1ielswb97f2wzr51zg5qb3hcvh' -Method 'GET' -Headers $headers
+    $response | ConvertTo-Json
+
 ## レスポンス
 
 <details>

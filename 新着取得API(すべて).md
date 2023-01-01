@@ -14,13 +14,20 @@ https://service-api.tver.jp/api/v1/callNewerDetail/all
 
 ## ヘッダ
 
-特に設定不要
-
-## パラメータ
-
 | パラメータ           | 値  | 備考 |
 | -------------------- | --- | ---- |
 | x-tver-platform-type | web |      |
+
+## パラメータ
+
+特に設定不要
+
+## サンプルコード
+
+	$headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
+	$headers.Add("x-tver-platform-type", " web")
+	$response = Invoke-RestMethod 'https://service-api.tver.jp/api/v1/callNewerDetail/all' -Method 'GET' -Headers $headers
+	$response | ConvertTo-Json
 
 ## レスポンス
 
