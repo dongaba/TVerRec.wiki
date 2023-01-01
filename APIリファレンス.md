@@ -28,6 +28,7 @@ https://platform-api.tver.jp/v2/api/platform_users/browser/create
 
 <details>
 <summary>レスポンス例はこちら</summary>
+
     {
     	"api_version": "v2",
     	"code": 0,
@@ -42,6 +43,7 @@ https://platform-api.tver.jp/v2/api/platform_users/browser/create
     		"agreement_version": ""
     	}
     }
+
 </details>
 
 ## トークンが必要な API
@@ -71,6 +73,7 @@ https://platform-api.tver.jp/service/api/v1/callHome
 
 <details>
 <summary>レスポンス例はこちら</summary>
+
     {
     	"api_version": "",
     	"code": 0,
@@ -6770,6 +6773,7 @@ https://platform-api.tver.jp/service/api/v1/callHome
     		"popup": null
     	}
     }
+
 </details>
 
 ### 設定取得 API(?)
@@ -6797,6 +6801,7 @@ https://api.reproio.com/v1/internal/web/config
 
 <details>
 <summary>レスポンス例はこちら</summary>
+
     {
     	"insight": {
     		"activated": true,
@@ -6936,4 +6941,5 @@ https://api.reproio.com/v1/internal/web/config
     	],
     	"send_errors": true
     }
+
 </details>
