@@ -1,5 +1,5 @@
 ## TVer API について
-
+コールで必要となる
 TVerRec は TVer の API を呼び出すことで番組の一覧や情報を取得しています。
 このページでは分かっている範囲で TVer の API のリファレンスを整理します。
 
@@ -7,24 +7,24 @@ TVerRec は TVer の API を呼び出すことで番組の一覧や情報を取�
 
 ### トークン取得 API
 
-#### 概要
+**概要**
 
 他の API コールで必要となる`platform_uid`と`platform_token`を取得することが可能。
 ここで取得した`platform_uid`と`platform_token`は数カ月間は継続使用ができる模様。
 
-#### メソッド
+**メソッド**
 
 POST
 
-#### エンドポイント
+**エンドポイント**
 
 https://platform-api.tver.jp/v2/api/platform_users/browser/create
 
-#### パラメータ
+**パラメータ**
 
 不要
 
-#### レスポンス例
+**レスポンス**
 
 <details>
 <summary>レスポンス例はこちら</summary>
@@ -50,26 +50,26 @@ https://platform-api.tver.jp/v2/api/platform_users/browser/create
 
 ### ホーム画面取得 API
 
-#### 概要
+**概要**
 
 https://tver.jp/ にアクセスした際のホームページのデータを取得する API
 
-#### メソッド
+**メソッド**
 
 GET
 
-#### エンドポイント
+**エンドポイント**
 
 https://platform-api.tver.jp/service/api/v1/callHome
 
-#### パラメータ
+**パラメータ**
 
 | パラメータ       | 値       | 備考                                |
 | ---------------- | :------- | :---------------------------------- |
 | platform_uid     | UID      | トークン取得 API で取得した UID     |
 | toplatform_token | トークン | トークン取得 API で取得したトークン |
 
-#### レスポンス例
+**レスポンス**
 
 <details>
 <summary>レスポンス例はこちら</summary>
@@ -6778,26 +6778,26 @@ https://platform-api.tver.jp/service/api/v1/callHome
 
 ### 設定取得 API(?)
 
-#### 概要
+**概要**
 
 用途不明
 
-#### メソッド
+**メソッド**
 
 POST
 
-#### エンドポイント
+**エンドポイント**
 
 https://api.reproio.com/v1/internal/web/config
 
-#### パラメータ
+**パラメータ**
 
 | パラメータ  | 値       | 備考                                   |
 | ----------- | :------- | :------------------------------------- |
 | token       | トークン | トークン取得 API で取得したトークン    |
 | sdk_version | 2.20.10  | 今後のバージョンアップで変更の可能性大 |
 
-#### レスポンス例
+**レスポンス**
 
 <details>
 <summary>レスポンス例はこちら</summary>
