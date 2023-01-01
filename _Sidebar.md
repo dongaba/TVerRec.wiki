@@ -1,4 +1,5 @@
 - [[Home]]
+  - [[https://github.com/dongaba/TVerRec/wiki#%E4%B8%BB%E3%81%AA%E6%A9%9F%E8%83%BD]]
 - [[1.PowerShellのインストール]]
 - [[2.初期設定・環境設定の方法]]
 - [[3.ダウンロード対象番組の設定]]
