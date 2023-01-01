@@ -18,7 +18,7 @@ https://api.reproio.com/v1/internal/web/config
 
 | パラメータ  | 値               | 備考                                     |
 | ----------- | ---------------- | ---------------------------------------- |
-| token       | {platform_token} | トークン取得 API で取得したトークン      |
+| token       | {platform_token} | トークン取得APIで取得したトークン        |
 | sdk_version | 2.22.5           | 今後のバージョンアップで変更の可能性あり |
 
 ## サンプルコード
