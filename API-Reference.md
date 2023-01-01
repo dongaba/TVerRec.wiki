@@ -2,7 +2,7 @@
 
 TVerRec は TVer の API を呼び出すことで番組の一覧や情報を取得しています。
 このページでは分かっている範囲で TVer の API のリファレンスを整理します。
-私一人で解析できるAPIには限りがあるので、ご協力いただける方は更新・追記をお願いします。
+私一人で解析できる API には限りがあるので、ご協力いただける方は更新・追記をお願いします。
 
 ## トークンが不要な API
 
@@ -11,6 +11,7 @@ TVerRec は TVer の API を呼び出すことで番組の一覧や情報を取�
 **概要**
 
 他の API コールで必要となる`platform_uid`と`platform_token`を取得することが可能。
+コールする度に新しい`platform_uid`と`platform_token`が付与される。
 ここで取得した`platform_uid`と`platform_token`は数カ月間は継続使用ができる模様。
 
 **メソッド**
@@ -21,9 +22,13 @@ POST
 
 https://platform-api.tver.jp/v2/api/platform_users/browser/create
 
+**ヘッダ**
+
+特に設定不要
+
 **パラメータ**
 
-不要
+特に設定不要
 
 **レスポンス**
 
@@ -53,7 +58,8 @@ https://platform-api.tver.jp/v2/api/platform_users/browser/create
 
 **概要**
 
-https://tver.jp/ にアクセスした際のホームページのデータを取得する API
+https://tver.jp/ にアクセスした際に表示されるホームページのコンテンツを取得することが可能。
+基本的にホームページに表示されるコンテンツの全てが取得可能。
 
 **メソッド**
 
@@ -63,12 +69,18 @@ GET
 
 https://platform-api.tver.jp/service/api/v1/callHome
 
+**ヘッダ**
+
+| パラメータ           | 値  | 備考 |
+| -------------------- | --- | ---- |
+| x-tver-platform-type | web |      |
+
 **パラメータ**
 
-| パラメータ       | 値       | 備考                                |
-| ---------------- | :------- | :---------------------------------- |
-| platform_uid     | UID      | トークン取得 API で取得した UID     |
-| toplatform_token | トークン | トークン取得 API で取得したトークン |
+| パラメータ       | 値               | 備考                                |
+| ---------------- | ---------------- | ----------------------------------- |
+| platform_uid     | {platform_uid}   | トークン取得 API で取得した UID     |
+| toplatform_token | {platform_token} | トークン取得 API で取得したトークン |
 
 **レスポンス**
 
@@ -6791,12 +6803,16 @@ POST
 
 https://api.reproio.com/v1/internal/web/config
 
+**ヘッダ**
+
+特に設定不要
+
 **パラメータ**
 
-| パラメータ  | 値       | 備考                                   |
-| ----------- | :------- | :------------------------------------- |
-| token       | トークン | トークン取得 API で取得したトークン    |
-| sdk_version | 2.20.10  | 今後のバージョンアップで変更の可能性大 |
+| パラメータ  | 値               | 備考                                     |
+| ----------- | ---------------- | ---------------------------------------- |
+| token       | {platform_token} | トークン取得 API で取得したトークン      |
+| sdk_version | 2.22.5           | 今後のバージョンアップで変更の可能性あり |
 
 **レスポンス**
 
@@ -6808,7 +6824,7 @@ https://api.reproio.com/v1/internal/web/config
     		"activated": true,
     		"trackable": true,
     		"app_id": 8643,
-    		"ip_address": "15.158.51.200",
+    		"ip_address": "15.158.51.199",
     		"id": 8639,
     		"data_upload_interval": 3000,
     		"reconfigure_interval": 180000,
