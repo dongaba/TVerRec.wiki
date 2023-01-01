@@ -10,7 +10,7 @@ POST
 
 ## エンドポイント
 
-https://platform-api.tver.jp/v2/api/platform_users/browser/create
+`https://platform-api.tver.jp/v2/api/platform_users/browser/create`
 
 ## ヘッダ
 

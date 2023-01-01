@@ -10,7 +10,7 @@ GET
 
 ## エンドポイント
 
-https://service-api.tver.jp/api/v1/callEpisodeRanking
+`https://service-api.tver.jp/api/v1/callEpisodeRanking`
 
 ## ヘッダ
 

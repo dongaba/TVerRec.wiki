@@ -9,7 +9,7 @@ GET
 
 ## エンドポイント
 
-https://platform-api.tver.jp/service/api/v1/callEpisode/{エピソードID}
+`https://platform-api.tver.jp/service/api/v1/callEpisode/{エピソードID}`
 
 {エピソードID}には`ep`で始まる10文字のエピソードIDを指定します。
 

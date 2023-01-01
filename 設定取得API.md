@@ -8,7 +8,7 @@ POST
 
 ## エンドポイント
 
-https://api.reproio.com/v1/internal/web/config
+`https://api.reproio.com/v1/internal/web/config`
 
 ## ヘッダ
 

@@ -9,7 +9,7 @@ GET
 
 ## エンドポイント
 
-https://service-api.tver.jp/api/v1/callSpecial
+`https://service-api.tver.jp/api/v1/callSpecial`
 
 ## ヘッダ
 

@@ -9,7 +9,7 @@ GET
 
 ## エンドポイント
 
-https://platform-api.tver.jp/service/api/v1/callHome
+`https://platform-api.tver.jp/service/api/v1/callHome`
 
 ##ヘッダ
 

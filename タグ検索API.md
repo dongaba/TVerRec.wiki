@@ -9,7 +9,7 @@ GET
 
 ## エンドポイント
 
-https://platform-api.tver.jp/service/api/v1/callTagSearch/{タグ}
+`https://platform-api.tver.jp/service/api/v1/callTagSearch/{タグ}`
 
 エンドポイントの{タグ}には以下のようなタグを指定できます。
 

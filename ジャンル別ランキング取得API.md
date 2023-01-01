@@ -11,7 +11,7 @@ GET
 
 ## エンドポイント
 
-https://service-api.tver.jp/api/v1/callEpisodeRankingDetail/{ジャンル}
+`https://service-api.tver.jp/api/v1/callEpisodeRankingDetail/{ジャンル}`
 
 エンドポイントの{ジャンル}には以下のジャンルを指定できます。
 
