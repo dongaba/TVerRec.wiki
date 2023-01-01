@@ -1,6 +1,6 @@
 ## 概要
 
-他の API コールで必要となる`platform_uid`と`platform_token`を取得することが可能。  
+他のAPIコールで必要となる`platform_uid`と`platform_token`を取得することが可能。  
 コールする度に新しい`platform_uid`と`platform_token`が付与される。  
 ここで取得した`platform_uid`と`platform_token`は数カ月間は継続使用ができる模様。
 
