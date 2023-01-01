@@ -1,26 +1,26 @@
-**概要**
+## 概要
 
 他の API コールで必要となる`platform_uid`と`platform_token`を取得することが可能。
 コールする度に新しい`platform_uid`と`platform_token`が付与される。
 ここで取得した`platform_uid`と`platform_token`は数カ月間は継続使用ができる模様。
 
-**メソッド**
+## メソッド
 
 POST
 
-**エンドポイント**
+## エンドポイント
 
 https://platform-api.tver.jp/v2/api/platform_users/browser/create
 
-**ヘッダ**
+## ヘッダ
 
 特に設定不要
 
-**パラメータ**
+## パラメータ
 
 特に設定不要
 
-**レスポンス**
+## レスポンス
 
 <details>
 <summary>レスポンス例はこちら</summary>
