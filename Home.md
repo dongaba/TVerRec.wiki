@@ -1,7 +1,5 @@
 ![Logo](https://raw.githubusercontent.com/dongaba/TVerRec/master/img/TVerRec-Logo-Low.png)
 
-## TVerRecとは
-
 TVerRecは、テレビ番組配信サイトTVer(ティーバー<https://tver.jp/>)の番組をダウンロード保存するためのダウンローダー、ダウンロード支援ツールです。
 
 - TVerRecはPowerShell CoreをインストールしたWindows/MacOS/Linuxで動作します。
