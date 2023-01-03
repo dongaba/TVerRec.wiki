@@ -1,6 +1,6 @@
 ## 概要
 
-他のAPIコールで必要となる`platform_uid`と`platform_token`を取得することが可能。  
+他の API コールで必要となる`platform_uid`と`platform_token`を取得することが可能。  
 コールする度に新しい`platform_uid`と`platform_token`が付与される。  
 ここで取得した`platform_uid`と`platform_token`は数カ月間は継続使用ができる模様。
 
@@ -22,11 +22,11 @@ POST
 
 ## サンプルコード
 
-	$headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
-	$headers.Add("Content-Type", "application/x-www-form-urlencoded")
-	$body = "device_type=pc"
-	$response = Invoke-RestMethod 'https://platform-api.tver.jp/v2/api/platform_users/browser/create' -Method 'POST' -Headers $headers -Body $body
-	$response | ConvertTo-Json
+    $headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
+    $headers.Add("Content-Type", "application/x-www-form-urlencoded")
+    $body = "device_type=pc"
+    $response = Invoke-RestMethod 'https://platform-api.tver.jp/v2/api/platform_users/browser/create' -Method 'POST' -Headers $headers -Body $body
+    $response | ConvertTo-Json
 
 ## レスポンス
 

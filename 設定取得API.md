@@ -18,13 +18,13 @@ POST
 
 | パラメータ  | 値               | 備考                                     |
 | ----------- | ---------------- | ---------------------------------------- |
-| token       | {platform_token} | トークン取得APIで取得したトークン        |
+| token       | {platform_token} | トークン取得 API で取得したトークン      |
 | sdk_version | 2.22.5           | 今後のバージョンアップで変更の可能性あり |
 
 ## サンプルコード
 
-	$response = Invoke-RestMethod 'https://api.reproio.com/v1/internal/web/config?token=9d874736-ffc7-45f8-af06-97206734e2f5&sdk_version=2.22.5' -Method 'POST' -Headers $headers
-	$response | ConvertTo-Json
+    $response = Invoke-RestMethod 'https://api.reproio.com/v1/internal/web/config?token=9d874736-ffc7-45f8-af06-97206734e2f5&sdk_version=2.22.5' -Method 'POST' -Headers $headers
+    $response | ConvertTo-Json
 
 ## レスポンス
 
