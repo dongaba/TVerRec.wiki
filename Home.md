@@ -7,7 +7,7 @@ TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.j
 
 - 動作に必要なツールは自動的にダウンロードされますが、うまくいかない場合は以下から取得してください。
   - [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases)
-  - [ffmpeg](https://www.ffmpeg.org/download.html) (Windows 環境のみ自動ダウンロードに対応)
+  - [ffmpeg](https://www.ffmpeg.org/download.html)
 
 ## 主な機能
 
@@ -61,7 +61,7 @@ TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.j
 12. TVerRec の安定版が更新されると自動アップデートされます。
 
     - TVerRec は起動時に最新版のチェックを自動で行います。
-    - TVerRec の最新版がリリースされている場合は自動的にダウンロードし、TVerRecを再起動します。
+    - TVerRec の最新版がリリースされている場合は自動的にダウンロードし、TVerRec を再起動します。
 
 ## 基本的な使い方
 
