@@ -41,6 +41,7 @@ TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.j
 
    - 例えば毎週同じ番組をダウンロードする場合、最終保存先に番組名のディレクトリがあれば自動的に全番組が最終保存先のディレクトリに移動されます。
    - 最終保存先に同名のディレクトリがなければ、ダウンロードファイルはダウンロード先ディレクトリに残り続けます。
+   - 機能の詳細については[こちら](https://github.com/dongaba/TVerRec/wiki/%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A%E3%83%BB%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A%E3%81%AE%E6%96%B9%E6%B3%95#tverrec-%E3%81%AE%E5%8B%95%E4%BD%9C)
 
 9. 動作に必要な youtube-dl や ffmpeg などの必要コンポーネントは**自動的に最新版がダウンロード**されます。(ffmpeg の自動ダウンロードは Windows のみ)
 
@@ -54,6 +55,13 @@ TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.j
     - トースト通知の詳細は[こちら](https://learn.microsoft.com/ja-jp/windows/apps/design/shell/tiles-and-notifications/toast-notifications-overview)
 
 11. **日本国外からも VPN 不要**で利用することができます。
+
+    - 日本国外からのダウンロード機能は TVeRec の機能ではなく youtube-dl の機能です。
+
+12. TVerRec の安定版が更新されると自動アップデートされます。
+
+    - TVerRec は起動時に最新版のチェックを自動で行います。
+    - TVerRec の最新版がリリースされている場合は自動的にダウンロードし、TVerRecを再起動します。
 
 ## 基本的な使い方
 
