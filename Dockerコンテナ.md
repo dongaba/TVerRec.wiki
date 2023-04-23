@@ -1,5 +1,3 @@
-## Docker コンテナ
-
 TVerRec は Docker で動作するコンテナイメージも[配布](https://hub.docker.com/r/dongaba/tverrec)しています。
 
 配布中のコンテナイメージはイメージサイズを最小限にするため AlpineLinux をベースとしています。([Docker ファイル](https://github.com/dongaba/TVerRec/blob/master/docker/Dockerfile.alpine))。
