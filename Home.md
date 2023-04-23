@@ -1,3 +1,5 @@
+# TVerRec
+
 ![Logo](https://raw.githubusercontent.com/dongaba/TVerRec/master/img/TVerRec-Logo-Low.png)
 
 TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.jp/>)の番組をダウンロード保存するためのダウンローダー、ダウンロード支援ツールです。
@@ -44,18 +46,16 @@ TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.j
 
 9. 動作に必要な youtube-dl や ffmpeg などの必要コンポーネントは**自動的に最新版がダウンロード**されます。(ffmpeg の自動ダウンロードは Windows のみ)
 
+   - 動作に必要なツールは自動的にダウンロードされますが、うまくいかない場合は以下から取得してください。
+     - [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases)
+     - [ffmpeg](https://www.ffmpeg.org/download.html)
+
 10. Windows 環境ではトースト通知によりダウンロードの進捗状況などを通知します。
 
     - 処理完了までの時間を表示しますが、あくまでも参考情報と思ってください。(ダウンロード条件の数をベースに算出しているため、ダウンロード対象本数によって大きく時間がずれることがあります)
     - トースト通知の詳細は[こちら](https://learn.microsoft.com/ja-jp/windows/apps/design/shell/tiles-and-notifications/toast-notifications-overview)
 
-11. 動作に必要なツールは自動インストール・ダウンロード
-
-    - 動作に必要なツールは自動的にダウンロードされますが、うまくいかない場合は以下から取得してください。
-      - [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases)
-      - [ffmpeg](https://www.ffmpeg.org/download.html) (Windows 環境のみ自動ダウンロードに対応)
-
-12. **日本国外からも VPN 不要**で利用することができます。
+11. **日本国外からも VPN 不要**で利用することができます。
 
 ## 基本的な使い方
 
