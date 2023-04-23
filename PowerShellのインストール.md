@@ -1,5 +1,3 @@
-# PowerShell のインストール
-
 TVerRec の動作には PowerShell が必要です。(PowerShell Core のみをサポート。Windows PowerShell はサポートしません)
 PowerShell がインストールされていれば、基本的には Windows でも MacOS でも Linux でも動作します。
 PowerShell の詳細については[こちら](https://learn.microsoft.com/ja-jp/powershell/)をご参照ください。
