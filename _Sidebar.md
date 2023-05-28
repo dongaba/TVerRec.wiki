@@ -10,6 +10,7 @@
 <details>
 
 <summary> [[TVer APIリファレンス]] </summary>
+
 - API の種別による分類
   - トークンが不要な API
     - [[トークン取得API]]
