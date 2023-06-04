@@ -13,8 +13,10 @@ Windows 環境での説明が主体となっていますが、MacOS や Linux �
 Windows 環境のみ GUI でご利用が可能です。
 
 1. `win/TVerRec.cmd`を実行してください。
-  * ユーザ設定が完了していたら以下のような画面が起動します。
-    ![image](https://github.com/dongaba/TVerRec/assets/83079591/10368184-1454-4b5d-8ded-16d1eb541b41)
+   * ユーザ設定が完了していたら以下のような画面が起動します。
+     ![image](https://github.com/dongaba/TVerRec/assets/83079591/10368184-1454-4b5d-8ded-16d1eb541b41)
+   * ユーザ設定が完了していない場合は以下のような画面が起動します。
+     ![image](https://github.com/dongaba/TVerRec/assets/83079591/6a601ec5-24f6-490d-ab8b-c9b511717ccc)
 
 
 
