@@ -1,3 +1,6 @@
+GUI 版は Windows 環境でのみ利用可能です。
+MacOS や Linux の場合は、CUI 版をご利用ください
+
 ## GUI での実行方法(Windows)
 
 Windows 環境のみ GUI でご利用が可能です。
