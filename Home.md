@@ -13,6 +13,10 @@ TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.j
 <img src="https://github.com/dongaba/TVerRec/assets/83079591/a170ace1-7ec0-40df-bb33-d7fa92a2e780" height="700">
 <img src="https://github.com/dongaba/TVerRec/assets/83079591/0b787ffc-05e7-409b-a958-cb42501210d6" height="700">
 
+### Windows CUI版の動作イメージ
+<img src="https://github.com/dongaba/TVerRec/assets/83079591/d5fda814-7e22-4f72-b01f-366e8549f7ee" width="800">
+
+
 ## 主な機能
 
 各機能の詳細は[こちらのページ](https://github.com/dongaba/TVerRec/wiki/%E4%B8%BB%E3%81%AA%E6%A9%9F%E8%83%BD)を参照してください。
