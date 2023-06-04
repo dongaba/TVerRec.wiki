@@ -10,8 +10,8 @@ TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.j
   - [ffmpeg](https://www.ffmpeg.org/download.html)
 
 ### Windows GUI版の動作イメージ
-<img src="https://github.com/dongaba/TVerRec/assets/83079591/a170ace1-7ec0-40df-bb33-d7fa92a2e780" width="200">
-<img src="https://github.com/dongaba/TVerRec/assets/83079591/a6e2ad73-9fc5-4a8c-9047-81866aceb5ad" width="200">
+<img src="https://github.com/dongaba/TVerRec/assets/83079591/a170ace1-7ec0-40df-bb33-d7fa92a2e780" width="350">
+<img src="https://github.com/dongaba/TVerRec/assets/83079591/a6e2ad73-9fc5-4a8c-9047-81866aceb5ad" width="350">
 
 ## 主な機能
 
