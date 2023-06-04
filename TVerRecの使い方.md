@@ -15,7 +15,10 @@ Windows 環境のみ GUI でご利用が可能です。
 1. `win/TVerRec.cmd`を実行してください。
    * ユーザ設定が完了していたら以下のような画面が起動します。
      ![image](https://github.com/dongaba/TVerRec/assets/83079591/10368184-1454-4b5d-8ded-16d1eb541b41)
-   * ユーザ設定が完了していない場合は以下のような画面が起動します。
+   * ユーザ設定が完了していない場合は以下のような画面が起動しますので、ユーザ設定を済ませる必要があります。
+     各設定項目の説明は、設定項目の左側の下矢印をクリックすると表示されます。
+     より詳細な説明が必要な場合は、[Wiki こちらのページ](https://github.com/dongaba/TVerRec/wiki/TVerRec%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)を参照してください。
+
      ![image](https://github.com/dongaba/TVerRec/assets/83079591/6a601ec5-24f6-490d-ab8b-c9b511717ccc)
 
 
