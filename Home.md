@@ -20,7 +20,7 @@ TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.j
 
 ## 主な機能
 
-各機能の詳細は[こちらのページ](https://github.com/dongaba/TVerRec/wiki/%E4%B8%BB%E3%81%AA%E6%A9%9F%E8%83%BD)を参照してください。
+各機能の詳細は[主な機能](https://github.com/dongaba/TVerRec/wiki/%E4%B8%BB%E3%81%AA%E6%A9%9F%E8%83%BD)を参照してください。
 
 1. 番組の**ジャンル**や**出演タレント**、**番組名**などの**キーワード指定**して**一括ダウンロード**します。
 2. TVer の**全録**が可能です。(厳密には録画ではなくダウンロード)
