@@ -3,8 +3,6 @@ MacOS や Linux の場合は、CUI 版をご利用ください
 
 ## Windows での実行方法
 
-Windows 環境のみ GUI でご利用が可能です。
-
 1. `win/TVerRec.cmd`を実行してください。
 
    - ユーザ設定が完了していたら以下のような画面が起動します。
