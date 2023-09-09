@@ -1,7 +1,7 @@
 TVerRec は Docker で動作するコンテナイメージも[配布](https://hub.docker.com/r/dongaba/tverrec)しています。
 
-配布中のコンテナイメージはイメージサイズを最小限にするため AlpineLinux をベースとしています。([Docker ファイル](https://github.com/dongaba/TVerRec/blob/master/docker/Dockerfile.alpine))。
-UbuntuLinux をベースにしたコンテナ用の[Docker ファイル](https://github.com/dongaba/TVerRec/blob/master/docker/Dockerfile.ubuntu)もありますので、お好みに合わせて自分でコンテナイメージを作成していただけます。
+配布中のコンテナイメージは Ubuntu22.04 をベースとしています。([Docker ファイル](https://github.com/dongaba/TVerRec/blob/master/docker/Dockerfile))。
+Alpine Linux をベースにしたコンテナ用の[Docker ファイル](https://github.com/dongaba/TVerRec/blob/master/docker/Dockerfile.alpine)もありますので、お好みに合わせて自分でコンテナイメージを作成していただけます。
 
 docker-compose.yaml のサンプルは以下です。
 
