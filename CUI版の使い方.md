@@ -101,9 +101,6 @@ Windows 環境での説明が主体となっていますが、CUI での実行�
 
 ## Linux/MacOS での実行方法
 
-`ffmpeg`と`youtube-dl`を`bin`ディレクトリに配置するか、パスが通っている状態にしてください。
+基本的にはWindowsと同じです。上記の Windows 用の説明の`win/*.cmd`は`unix/*.sh`に読み替えて実行してください。
+`ffmpeg`と`youtube-dl`が自動的にダウンロードされない場合は、`ffmpeg`と`youtube-dl`を`bin`ディレクトリに配置してください。
 実行権限の付与を忘れずに行いましょう。
-
-- Path が通っている状態になっていれば`conf/system_setting.ps1`にパスを記載する必要はありません。
-- `conf/system_setting.ps1`にパスを記載する際は、**相対パス指定で**`ffmpeg`と`youtube-dl`のパスを記述してください。
-- 上記の Windows 用の説明の`win/*.cmd`は`unix/*.sh`に読み替えて実行してください。
