@@ -1,4 +1,4 @@
-![Logo](https://raw.githubusercontent.com/dongaba/TVerRec/master/img/TVerRec-Logo.png)
+![Logo](https://raw.githubusercontent.com/dongaba/TVerRec/master/resources/img/TVerRec-Logo.png)
 
 TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.jp/>)の番組をダウンロード保存するためのダウンローダー、ダウンロード支援ツールです。
 
@@ -32,7 +32,7 @@ TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.j
 7. また、ダウンロードした**番組が破損していないかの検証**も行います。
 8. ダウンロードされたファイルは、最終移動先に**自動的に整理**可能です。
 9. 動作に必要な youtube-dl や ffmpeg などの必要コンポーネントは**自動的に最新版がダウンロード**されます。
-10. Windows/Mac 環境ではトースト通知により動作状況を通知します。
+10. 環境ではトースト通知により動作状況を通知します。
 11. **日本国外からも VPN 不要**で利用することができます。
-12. TVerRec の安定版が更新されると自動アップデートされます。
+12. TVerRec の安定版が更新されるとアップデートが通知されます。
 13. Windows 環境のみ GUI も利用可能です。
