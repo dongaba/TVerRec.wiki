@@ -8,7 +8,7 @@ TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.j
 - 動作に必要なツールは自動的にダウンロードされますが、うまくいかない場合は以下から取得してください。
   - [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases)
   - [ffmpeg(公式)](https://www.ffmpeg.org/download.html)
-  - [ffmpeg(yt-dlp版)](https://github.com/yt-dlp/FFmpeg-Builds/releases) (WindowsとLinuxのみ)
+  - [ffmpeg(yt-dlp 版)](https://github.com/yt-dlp/FFmpeg-Builds/releases) (Windows と Linux のみ)
 
 ### Windows GUI 版の動作イメージ
 
@@ -27,7 +27,7 @@ TVerRec は、テレビ番組配信サイト TVer(ティーバー<https://tver.j
 2. TVer の**全録**が可能です。(厳密には録画ではなくダウンロード)
 3. TVer の**番組サムネイルをダウンロードファイルに埋め込み**ます。
 4. 字幕データが TVer にある場合は、**字幕情報もダウンロードファイルに埋め込み**ます。
-5. 並列ダウンロードによる**高速ダウンロード**が可能です。(当方環境では 1Gbps の回線で 800Mbps でダウンロード可能)
+5. 並列ダウンロードによる**高速ダウンロード**が可能です。(当方環境では 1Gbps の回線で 1Gbps でダウンロード可能)
 6. もちろん**番組を 1 本ずつ指定したダウンロード**も可能です。
 7. また、ダウンロードした**番組が破損していないかの検証**も行います。
 8. ダウンロードされたファイルは、最終移動先に**自動的に整理**可能です。
