@@ -18,7 +18,7 @@ docker-compose.yaml のサンプルは以下です。
 
         build:
           context: .
-          dockerfile: ./resources/docker/Dockerfile
+          dockerfile: ./Dockerfile
 
         environment:
           POWERSHELL_TELEMETRY_OPTOUT: 1
