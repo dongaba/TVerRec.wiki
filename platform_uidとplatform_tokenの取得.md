@@ -11,10 +11,10 @@
 ![image](https://github.com/dongaba/TVerRec/assets/83079591/00291faa-3d82-4f15-bb3e-515b6b936e59)
 
 3. `ネットワークタブ`を開く
-![image](https://github.com/dongaba/TVerRec/assets/83079591/53aa6d8b-7ae5-4121-a748-ec2554096b14)
+![image](https://github.com/dongaba/TVerRec/assets/83079591/daabd565-aa4f-42a6-9a9e-c2dab549c86a)
 
 4. フィルタに`platform_`と入力し、`Fetch/XHR`を選択する
-![image](https://github.com/dongaba/TVerRec/assets/83079591/35987648-24bd-49d1-8d16-4951c687d71f)
+![image](https://github.com/dongaba/TVerRec/assets/83079591/d7d613a3-9913-4569-b4cc-32bc0c749d20)
 
 5. ブラザでTVerのページを再読み込みする
 すると開発者ツールにいくつかの通信が表示されます
