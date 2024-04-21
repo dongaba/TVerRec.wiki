@@ -38,33 +38,42 @@ platform_uidとplatform_tokenの取得方法には以下の2つがあります�
 ## Chrome拡張機能のTVerRec Assistantを使う
 
 1. Google Chromeを開き、右上の三点リーダをクリック
+
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/3ebe1c31-970a-437e-bd8b-178ef014a7c8)
 
 2. `拡張機能`→`拡張機能を管理`を開く
+
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/fd3ddebe-da03-4697-be46-24cbc430df2e)
 
 3. `デベロッパーモード`をオンにする
+
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/63046654-526b-491a-9ce1-d76843cfe3f0)
 
 4. `パッケージ化されていない拡張機能を読み込む`をクリックする
+
     ファイル選択ダイアログが開くので、TVerRecフォルダ配下の`resources`→`crx`と辿り、`TVerRecAssistant`を選択する
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/a0438a43-dac9-41e0-8388-e534ee49ab1f)
     するとTVerRec Assistantが読み込まれます。
 
 5. TVerRec Assistantをピン留めする
+
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/ecdcdced-fb01-4ca5-9a58-ce7fbe03dc62)
 
 6. ツールバーに追加されたTVerRec Assistantのアイコンをクリックし、ポップアップを表示する
+
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/dc94e027-d6af-4cc9-a4ad-b604fc541fda)
 
 7. `Refresh`ボタンをクリックする
+
     すると新規タブにTVerが自動的に開かれます。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/6253d489-efe1-4966-80a2-c658e23614d2)
 
-8. 以下のような画面が表示された場合は、`更新する`ボタンをクリックする
+8. 以下のような画面が表示された場合は、`更新する`ボタンをクリックします。
+
     TVerRec Assistantは自動的に`更新する`ボタンをクリックするように作られていますが、うまくクリックできない場合があります。
     (自動クリックがうまく行った場合は以下の画面が一瞬表示されその後TVerのページが再読込されます。)
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/25029f40-557f-4d73-82fa-5e5c5c2e4ee2)
 
 9. 再度ツールバーのTVerRec Assistantのアイコンをクリックすると、ポップアップにplatform_uidとplatform_tokenが表示されます。
+
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/3385089b-8578-4475-a76b-1da632cd3475)
