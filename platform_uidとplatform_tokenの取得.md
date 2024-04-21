@@ -41,7 +41,7 @@ platform_uidとplatform_tokenの取得方法には以下の2つがあります�
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/3ebe1c31-970a-437e-bd8b-178ef014a7c8)
 
 2. `拡張機能`→`拡張機能を管理`を開く
-    ![image](https://github.com/dongaba/TVerRec/assets/83079591/e17ca65f-c8a0-43f9-b151-ef7e90fe3429)
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/3fe74ff7-7b88-48b2-bed0-5bf79f019b79)
 
 3. `デベロッパーモード`をオンにする
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/63046654-526b-491a-9ce1-d76843cfe3f0)
