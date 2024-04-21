@@ -1,10 +1,11 @@
-## platform_uidとplatform_tokenの取得方法には以下の2つがあります。
+platform_uidとplatform_tokenの取得方法には以下の2つがあります。
+
 * ブラウザの開発者ツールを使う
 * Chrome拡張機能のTVerRec Assistantを使う
 
 ## ブラウザの開発者ツールを使う
-1. ブラウザで`https://tver.jp/`を開く
 
+1. ブラウザで`https://tver.jp/`を開く
   ![image](https://github.com/dongaba/TVerRec/assets/83079591/d17d1d6e-317c-4087-a992-d56d22e2c004)
 
 2. `F12`キーを押して開発者ツールを開く
@@ -33,11 +34,5 @@
 
   すると`クエリ文字列パラメータ`の箇所にplatform_uidとplatform_tokenが表示されます。
   ![image](https://github.com/dongaba/TVerRec/assets/83079591/25537d66-07af-4d74-9b79-6c08135b7581)
-
-
-
-
-
-
 
 ## Chrome拡張機能のTVerRec Assistantを使う
