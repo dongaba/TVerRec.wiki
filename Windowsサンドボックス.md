@@ -3,6 +3,7 @@
 * Windowsサンドボックスとは
 * TVerRecで構築するWindowsサンドボックス環境
 * TVerRecのWindowsサンドボックスでの動作手順
+* Windowsサンドボックスの日本語化
 
 ## Windowsサンドボックスとは
 
@@ -78,7 +79,18 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
     開いたフォルダの`TVerRec`をダブルクリックして実行します。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/fcf100ce-cd30-4d5e-93e4-3663c415c813)
     
+## Windowsサンドボックスの日本語化
 
+Windowsサンドボックスは、Windows11上ではホストOSの言語設定に関わらず英語で起動します。
+Windows11でサンドボックスを日本語化するにはデスクトップ上の`日本語化`をダブルクリックしてください。
+![image](https://github.com/dongaba/TVerRec/assets/83079591/b89322c9-3646-49e3-90c0-49795da95e51)
+
+日本語化設定をした後にはWindowsサンドボックスを再起動する必要があります。
+以下のようにダイアログが表示されますので、`OK`を押してサンドボックスを再起動してください。
+![image](https://github.com/dongaba/TVerRec/assets/83079591/3b5bf9a5-53ac-4c0c-8e1c-f67d89164728)
+
+再起動後には以下のようにサンドボックスが日本語化されます。
+![image](https://github.com/dongaba/TVerRec/assets/83079591/d284076d-7d4c-47c8-adf0-c8370c17f052)
 
 
     
