@@ -76,8 +76,24 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
 
 5. TVerRecの起動
 
-    開いたフォルダの`TVerRec`をダブルクリックして実行します。
+    開いたフォルダの`TVerRec`をダブルクリックして実行します。以降の操作はホストPC上でのTVeRecと同様です。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/fcf100ce-cd30-4d5e-93e4-3663c415c813)
+
+    ただし、デスクトップ上の`TVerRec`フォルダ以外はホストPCとは共有されていませんので、ダウンロード後の動画をホストPCに移動するには`TVerRec`フォルダ配下を使用するか、別のフォルダ共有を構成ファイルに追加してください。
+    例として、ホストPCの`D:\download`をサンドボックスのデスクトップ上の`download`フォルダにマッピングするには以下のように構成ファイルを変更します、
+
+    ```
+  <MappedFolders>
+    <MappedFolder>
+      <HostFolder>..\..\</HostFolder>
+      <SandboxFolder>C:\Users\WDAGUtilityAccount\Desktop\TVerRec</SandboxFolder>
+    </MappedFolder>
+    <MappedFolder>
+      <HostFolder>D:\download</HostFolder>
+      <SandboxFolder>C:\Users\WDAGUtilityAccount\Desktop\download</SandboxFolder>
+    </MappedFolder>
+  </MappedFolders>
+    ```
     
 ## Windowsサンドボックスの日本語化
 
