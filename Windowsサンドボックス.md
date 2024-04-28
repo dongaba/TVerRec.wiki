@@ -78,8 +78,7 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
     開いたフォルダの`TVerRec`をダブルクリックして実行します。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/fcf100ce-cd30-4d5e-93e4-3663c415c813)
     
-    TVerRecが起動するので、`設定`ボタンをクリックして設定を行います。
-    ![image](https://github.com/dongaba/TVerRec/assets/83079591/e0df4967-e340-4aad-a735-73616d320675)
+
 
 
     
