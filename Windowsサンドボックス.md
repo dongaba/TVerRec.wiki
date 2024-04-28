@@ -60,7 +60,7 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
 
     サンドボックス環境はまっさらのWindowsのため、PowerShellCoreがインストールされていません。
     デスクトップ上の`PowerShellインストール`を実行することで、PowerShellCoreをインストールすることができます。(その時点の最新のPowerShellCoreがインストールされます。)
-    ![image](https://github.com/dongaba/TVerRec/assets/83079591/f5461df5-77dd-4317-9ab3-5d77ba8dd22d)
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/2efa7fe7-090d-41aa-9fbb-b2f60da5b32b)
 
     PowerShellCoreをインストールするためにWinGetを使っています。WindowsサンドボックスにはWinGetがインストールされていないため、まずはWinGetをダウンロードしてインストールします。
     WinGetはダウンロードサイズが300MBほどあるので、ダウンロードするには数分から十数分かかります。
