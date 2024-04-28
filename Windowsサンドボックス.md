@@ -1,0 +1,41 @@
+ネットからダウンロードしてきた怪しいソフト(TVerRec)を使うのがためらわれるという方や、万が一にもローカル環境を絶対に壊されたくないという方のために、TVerRecではWindows SandBox上での動作をサポートしています。
+
+* Windowsサンドボックスとは
+* TVerRecで構築するWindowsサンドボックス環境
+* TVerRecのWindowsサンドボックスでの動作手順
+
+## Windowsサンドボックスとは
+
+Windows10/11のProエディション以上で使える使い捨ての実験環境です。
+サンドボックス内で実行されたアプリケーションは、サンドボックスを動作させているPCから切り離されて実行されるため、安心して様々なアプリケーションのテストなどを試すことができます。
+他の仮想化ソリューションと違い、Windowsのライセンスを別途用意する必要はありませんが、サンドボックスを閉じると毎回環境が削除されます。
+
+Windowsサンドボックスが使える要件などの詳細は[詳細はこちらを参照](https://learn.microsoft.com/ja-jp/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview)してください。
+
+## TVerRecで構築するWindowsサンドボックス環境
+
+TVerRecで標準で用意しているWindowsサンドボックスの構成ファイルは以下のようになっています。(内容が古い可能性があるので、最新版は[こちら](https://github.com/dongaba/TVerRec/blob/master/resources/wsb/TVerRec.wsb)をご確認ください)
+メモリは2GBの設定、仮想GPUを有効化し、クリップボード同期を設定済みです。
+ダウンロード(または `git clone`)したTVerRecのフォルダをサンドボックスのデスクトップ上にマウント共有しており、TVerRecのフォルダ配下のみホストPCと共有された状態です。
+メモリは2GBでも十分に動作すると思いますが、必要に応じて変更していただくことも可能です。
+
+```
+<Configuration Name="TVerRec">
+  <MemoryInMB>2048</MemoryInMB>
+  <vGPU>Enable</vGPU>
+  <Networking>Default</Networking>
+  <ClipboardRedirection>Default</ClipboardRedirection>
+  <MappedFolders>
+    <MappedFolder>
+      <HostFolder>..\..\</HostFolder>
+      <SandboxFolder>C:\Users\WDAGUtilityAccount\Desktop\TVerRec</SandboxFolder>
+    </MappedFolder>
+  </MappedFolders>
+  <LogonCommand>
+    <Command>C:\Users\WDAGUtilityAccount\Desktop\TVerRec\resources\wsb\setup\setup.cmd</Command>
+  </LogonCommand>
+</Configuration>
+```
+
+
+## TVerRecのWindowsサンドボックスでの動作手順
