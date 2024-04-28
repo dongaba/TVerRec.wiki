@@ -65,11 +65,11 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
 
     PowerShellCoreをインストールするためにWinGetを使っています。WindowsサンドボックスにはWinGetがインストールされていないため、まずはWinGetをダウンロードしてインストールします。
     WinGetはダウンロードサイズが300MBほどあるので、ダウンロードするには数分から十数分かかります。
-    
+
     以下のダイアログが出たらPowerShellのインストールが完了した状態です。
     `OK`をクリックするとコマンドプロンプトが閉じ、TVerRecのフォルダが開きます。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/b2f9965f-0936-4ba8-a3d9-4baba660f033)
-    
+
     PowerShellCoreのインストールが完了するまで全体で30分程度かかることもあります。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/a2397430-1d78-46e7-8225-3cd1d020909c)
 
@@ -94,7 +94,7 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
         </MappedFolder>
       </MappedFolders>
     ```
-    
+
 ## Windowsサンドボックスの日本語化
 
 Windowsサンドボックスは、Windows11上ではホストOSの言語設定に関わらず英語で起動します。
@@ -105,6 +105,3 @@ Windows11でサンドボックスを日本語化するにはデスクトップ�
 
 再起動後には以下のようにサンドボックスが日本語化されます。(違いがわかりにくいですが、検索ボックスが日本語になっています)
 ![image](https://github.com/dongaba/TVerRec/assets/83079591/d284076d-7d4c-47c8-adf0-c8370c17f052)
-
-
-    
