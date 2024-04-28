@@ -65,7 +65,8 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
     PowerShellCoreをインストールするためにWinGetを使っています。WindowsサンドボックスにはWinGetがインストールされていないため、まずはWinGetをダウンロードしてインストールします。
     WinGetはダウンロードサイズが300MBほどあるので、ダウンロードするには数分から十数分かかります。
     
-    以下のダイアログが出たらPowerShellのインストールが完了した状態です。`OK`をクリックするとTVerRecのフォルダが開きます。
+    以下のダイアログが出たらPowerShellのインストールが完了した状態です。
+    `OK`をクリックするとコマンドプロンプトが閉じ、TVerRecのフォルダが開きます。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/b2f9965f-0936-4ba8-a3d9-4baba660f033)
     
     PowerShellCoreのインストールが完了するまで全体で30分程度かかることもあります。
@@ -73,5 +74,12 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
 
 
 5. TVerRecの起動
+
+    開いたフォルダの`TVerRec`をダブルクリックして実行します。
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/fcf100ce-cd30-4d5e-93e4-3663c415c813)
+    
+    TVerRecが起動するので、`設定`ボタンをクリックして設定を行います。
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/e0df4967-e340-4aad-a735-73616d320675)
+
 
     
