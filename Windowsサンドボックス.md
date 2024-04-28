@@ -61,8 +61,7 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
     表示されたダイアログの一番下にあるチェックボックス(`セキュリティ:`欄の`許可する(K)`)にチェックを入れて`OK`をクリックしてください。
     その後、再度zipを展開して手順の1番目からやり直してください。
 
-    ![image](https://github.com/dongaba/TVerRec/assets/83079591/283e1646-c10a-4e58-bc51-11d005c1d52c)
-
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/297bcbaf-155d-41c2-8b57-e15a1fea9ec0)
 
 3. サンドボックスの起動完了を待機
 
