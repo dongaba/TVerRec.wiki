@@ -53,6 +53,7 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/dc3f7fbf-205e-45b3-b662-6292a3b6fff1)
 
     `TVerRec.wsb`を開く際に以下のようなダイアログが出る場合は、ダウンロードしたzipファイルの設定を変更したうえで再度zipファイルを展開する必要があります。
+    (これをやらないと手順の3番目以降が実行できません)
 
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/9b3de101-81c7-4c80-a349-ff6c401ca846)
 
