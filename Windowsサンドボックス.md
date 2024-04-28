@@ -41,3 +41,28 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
 
 
 ## TVerRecのWindowsサンドボックスでの動作手順
+
+1. TVerRecフォルダ配下の`resources\wsb`フォルダを開く
+
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/f78079f4-0669-4588-a42a-b9462cd8eb16)
+
+2. `TVerRec.wsb`を開く
+
+    以下のようなウィンドウが開きます。
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/8698c098-74af-4a2c-a8d4-3cda0db24642)
+
+3. サンドボックスの起動完了を待機
+
+    デスクトップに`PowerShellインストール`と`日本語化`のショートカットが出てきたらサンドボックスの起動完了です。
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/c2f69f21-180c-429e-94c8-05cc32a7b5ed)
+
+4. PowerShellをインストール
+
+    サンドボックス環境はまっさらのWindowsのため、PowerShellCoreがインストールされていません。
+    デスクトップ上の`PowerShellインストール`を実行することで、PowerShellCoreをインストールすることができます。(その時点の最新のPowerShellCoreがインストールされます。)
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/f5461df5-77dd-4317-9ab3-5d77ba8dd22d)
+
+    PowerShellCoreをインストールするためにWinGetを使っています。WindowsサンドボックスにはWinGetがインストールされていないため、まずはWinGetをダウンロードしてインストールします。
+    WinGetはダウンロードサイズが300MBほどあるので、ダウンロードするには数分から十数分かかります。
+
+5. 
