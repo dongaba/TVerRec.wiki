@@ -83,8 +83,6 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
 
 Windowsサンドボックスは、Windows11上ではホストOSの言語設定に関わらず英語で起動します。
 Windows11でサンドボックスを日本語化するにはデスクトップ上の`日本語化`をダブルクリックしてください。
-![image](https://github.com/dongaba/TVerRec/assets/83079591/b89322c9-3646-49e3-90c0-49795da95e51)
-
 日本語化設定をした後にはWindowsサンドボックスを再起動する必要があります。
 以下のようにダイアログが表示されますので、`OK`を押してサンドボックスを再起動してください。
 ![image](https://github.com/dongaba/TVerRec/assets/83079591/3b5bf9a5-53ac-4c0c-8e1c-f67d89164728)
