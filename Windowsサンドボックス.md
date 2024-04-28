@@ -49,12 +49,12 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
 2. `TVerRec.wsb`を開く
 
     以下のようなウィンドウが開きます。
-    ![image](https://github.com/dongaba/TVerRec/assets/83079591/78c099d6-fd37-4fe3-99eb-857f08a3383c)
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/dc3f7fbf-205e-45b3-b662-6292a3b6fff1)
 
 3. サンドボックスの起動完了を待機
 
     デスクトップに`PowerShellインストール`と`日本語化`のショートカットが出てきたらサンドボックスの起動完了です。
-    ![image](https://github.com/dongaba/TVerRec/assets/83079591/c2f69f21-180c-429e-94c8-05cc32a7b5ed)
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/26023b5f-de3e-48e6-9f9b-422aa3135ace)
 
 4. PowerShellをインストール
 
