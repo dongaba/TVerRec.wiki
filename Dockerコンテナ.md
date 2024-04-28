@@ -1,6 +1,6 @@
 TVerRec は Docker で動作するコンテナイメージも[配布](https://hub.docker.com/r/dongaba/tverrec)しています。
 
-配布中のコンテナイメージは Ubuntu22.04 をベースとしています。([Docker ファイル](https://github.com/dongaba/TVerRec/blob/master/docker/Dockerfile))。
+配布中のコンテナイメージは Ubuntu24.04 をベースとしています。([Docker ファイル](https://github.com/dongaba/TVerRec/blob/master/resources/docker/Dockerfile))。
 
 docker-compose.yaml のサンプルは以下です。
 
