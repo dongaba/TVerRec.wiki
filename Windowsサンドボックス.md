@@ -49,7 +49,7 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
 2. `TVerRec.wsb`を開く
 
     以下のようなウィンドウが開きます。
-    ![image](https://github.com/dongaba/TVerRec/assets/83079591/8698c098-74af-4a2c-a8d4-3cda0db24642)
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/78c099d6-fd37-4fe3-99eb-857f08a3383c)
 
 3. サンドボックスの起動完了を待機
 
@@ -67,7 +67,10 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
     
     以下のダイアログが出たらPowerShellのインストールが完了した状態です。`OK`をクリックするとTVerRecのフォルダが開きます。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/b2f9965f-0936-4ba8-a3d9-4baba660f033)
+    
     PowerShellCoreのインストールが完了するまで全体で30分程度かかることもあります。
+    ![image](https://github.com/dongaba/TVerRec/assets/83079591/a2397430-1d78-46e7-8225-3cd1d020909c)
+
 
 5. TVerRecの起動
 
