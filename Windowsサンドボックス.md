@@ -8,7 +8,7 @@
 ## Windowsサンドボックスとは
 
 Windows10/11のProエディション以上で使える使い捨ての実験環境です。
-サンドボックス内で実行されたアプリケーションは、サンドボックスを動作させているPCから切り離されて実行されるため、安心して様々なアプリケーションのテストなどを試すことができます。
+サンドボックス内で実行されたアプリケーションは、サンドボックスを動作させているPC(ホストPC)から切り離されて実行されるため、安心して様々なアプリケーションのテストなどを試すことができます。
 他の仮想化ソリューションと違い、Windowsのライセンスを別途用意する必要はありませんが、サンドボックスを閉じると毎回環境が削除されます。
 
 Windowsサンドボックスが使える要件などの詳細は[詳細はこちらを参照](https://learn.microsoft.com/ja-jp/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview)してください。
