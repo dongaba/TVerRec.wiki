@@ -42,7 +42,7 @@ GET
 
     $headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
     $headers.Add("x-tver-platform-type", " web")
-    $response = Invoke-RestMethod 'https://platform-api.tver.jp/service/api/v1/callTagSearch/drama?platform_uid=8d8a061474d74199b3aaa6a1e326cf1719aa&platform_token=84eu8sxijdp4o2m1xumeyd1j7obe08n2zujf54qg' -Method 'GET' -Headers $headers
+    $response = Invoke-RestMethod 'https://platform-api.tver.jp/service/api/v1/callTagSearch/drama?platform_uid=ab41d3b879c0464d82b50f08f4001bb5d51a&platform_token=n0ts0n8ybf0vlouyp3ld8q0mk67jgfzvt811tp0t' -Method 'GET' -Headers $headers
     $response | ConvertTo-Json
 
 ## レスポンス

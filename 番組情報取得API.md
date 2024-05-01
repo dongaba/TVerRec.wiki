@@ -31,7 +31,7 @@ GET
 
     $headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
     $headers.Add("x-tver-platform-type", "web")
-    $response = Invoke-RestMethod 'https://platform-api.tver.jp/service/api/v1/callEpisode/ep1rebtxqr?platform_uid=9d765395a7764d2fbd4bb4b19c69967acba6&platform_token=uwpf0amu2ir8sj2edkaflz1zm4n89gz8fsvz94dc' -Method 'GET' -Headers $headers
+    $response = Invoke-RestMethod 'https://platform-api.tver.jp/service/api/v1/callEpisode/ep1rebtxqr?platform_uid=ab41d3b879c0464d82b50f08f4001bb5d51a&platform_token=n0ts0n8ybf0vlouyp3ld8q0mk67jgfzvt811tp0t' -Method 'GET' -Headers $headers
     $response | ConvertTo-Json
 
 ## レスポンス
