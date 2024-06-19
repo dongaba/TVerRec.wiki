@@ -2,45 +2,39 @@ TVerRec は Docker で動作するコンテナイメージも[配布](https://hu
 
 配布中のコンテナイメージは Ubuntu24.04 をベースとしています。([Docker ファイル](https://github.com/dongaba/TVerRec/blob/master/resources/docker/Dockerfile))。
 
-docker-compose.yaml のサンプルは以下です。
+  docker-compose.yaml のサンプルは以下です。
+  
+  version: "3.8"
+  
+  services:
+    tverrec:
+      container_name: TVerRec-loop
+      image: dongaba/tverrec:latest
+      hostname: "tverrec"
+      restart: unless-stopped
+      tty: true
+      stdin_open: true
+  
+      build:
+        context: .
+        dockerfile: ./Dockerfile
+  
+      environment:
+        POWERSHELL_TELEMETRY_OPTOUT: 1
+  
+      tmpfs:
+        - /mnt/Temp
+  
+      volumes:
+        - temp:/mnt/Temp
+        - work:/mnt/Work
+        - save:/mnt/Save
+        - container-data:/app/TVerRec/container-data
+  
+  volumes:
+    temp:
+    work:
+    save:
+    container-data:
+  
 
-    version: '3.8'
-
-    services:
-      tverrec:
-        container_name: bulkdownload
-        image: dongaba/tverrec:latest
-        hostname: 'tverrec'
-        restart: unless-stopped
-        tty: true
-        stdin_open: true
-        network_mode: "host"
-
-        build:
-          context: .
-          dockerfile: ./Dockerfile
-
-        environment:
-          POWERSHELL_TELEMETRY_OPTOUT: 1
-          COMPOSE_PROJECT_NAME: tverrec
-
-        tmpfs:
-          - /mnt/Temp
-
-        volumes:
-          - type: bind
-            source: ~/ContainerData/Work
-            target: /mnt/Work
-          - type: bind
-            source: ~/ContainerData/Video
-            target: /mnt/Video
-          - type: bind
-            source: ~/ContainerData/container-data
-            target: /app/TVerRec/container-data
-
-        cap_add:
-          - ALL
-
-        cap_drop:
-          - NET_ADMIN
-          - SYS_ADMIN
