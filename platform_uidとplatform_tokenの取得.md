@@ -1,7 +1,7 @@
-platform_uidとplatform_tokenの取得方法には以下の2つがあります。
+platform_uid、platform_token、member_sidの取得方法には以下の2つがあります。
 
-**platform_uidとplatform_tokenの取得前にTVerIDからログアウトしてください。**
-**TVerIDにログインした状態ではマイページに登録した番組が取得できません。**
+**Version 3.2.3からTVerIDにログインした状態でもマイページに登録した番組が取得できるようになりました。**
+**以前のバージョンのTVerRec Assistantをご利用の方は、TVerRec Assistantを更新してください。**
 
 * ブラウザの開発者ツールを使う
 * Chrome拡張機能のTVerRec Assistantを使う
