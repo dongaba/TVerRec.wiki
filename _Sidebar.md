@@ -7,7 +7,7 @@
 - [[初期設定・環境設定の方法]]
   - [[基本的な設定]]
   - [[高度な設定]]
-  - [[platform_uidとplatform_tokenの取得]]
+  - [[platform_uid、platform_token、member_sidの取得]]
 - [[ダウンロード対象番組の設定]]
 - [[ダウンロード対象外番組の設定]]
 - [[高度な設定]]
