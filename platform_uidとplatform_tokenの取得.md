@@ -3,6 +3,9 @@ platform_uid、platform_token、member_sidの取得方法には以下の2つが�
 **Version 3.2.3からTVerIDにログインした状態でもマイページに登録した番組が取得できるようになりました。**
 **以前のバージョンのTVerRec Assistantをご利用の方は、TVerRec Assistantを更新してください。**
 
+**TVerIDを使用せず、匿名でTVerを使用する場合には、member_sidの情報は取得不要です。platform_uid、platform_tokenの値だけ取得してください**
+**TVerIDを使用する場合には、platform_uid、platform_tokenの情報は取得不要です。member_sidの値だけ取得してください**
+
 * ブラウザの開発者ツールを使う
 * Chrome拡張機能のTVerRec Assistantを使う
 
@@ -20,7 +23,7 @@ platform_uid、platform_token、member_sidの取得方法には以下の2つが�
 
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/daabd565-aa4f-42a6-9a9e-c2dab549c86a)
 
-4. フィルタに`platform_`と入力し、`Fetch/XHR`を選択する
+4. フィルタに`platform_`(member_sid取得時は`member_`)と入力し、`Fetch/XHR`を選択する
 
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/d7d613a3-9913-4569-b4cc-32bc0c749d20)
 
@@ -35,7 +38,7 @@ platform_uid、platform_token、member_sidの取得方法には以下の2つが�
 
 7. ペイロードタブを開く
 
-    すると`クエリ文字列パラメータ`の箇所にplatform_uidとplatform_tokenが表示されます。
+    すると`クエリ文字列パラメータ`の箇所にplatform_uidとplatform_token(member_sid取得時は`member_sid`)が表示されます。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/25537d66-07af-4d74-9b79-6c08135b7581)
 
 ## Chrome拡張機能のTVerRec Assistantを使う
@@ -77,6 +80,8 @@ platform_uid、platform_token、member_sidの取得方法には以下の2つが�
     (自動クリックがうまく行った場合は以下の画面が一瞬表示されその後TVerのページが再読込されます。)
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/25029f40-557f-4d73-82fa-5e5c5c2e4ee2)
 
-9. 再度ツールバーのTVerRec Assistantのアイコンをクリックすると、ポップアップにplatform_uidとplatform_tokenが表示されます。
+9. 再度ツールバーのTVerRec Assistantのアイコンをクリックすると、ポップアップにplatform_uid、platform_token、member_sidが表示されます。
+
+    **TVerIDにログインしていない状態ではmember_sidは取得できません。**
 
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/3385089b-8578-4475-a76b-1da632cd3475)
