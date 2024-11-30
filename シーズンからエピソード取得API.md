@@ -10,7 +10,7 @@ GET
 
 `https://platform-api.tver.jp/service/api/v1/callSeasonEpisodes/{シーズンID}`
 
-{シーズン ID}には`s`で始まる 8 文字のシーズン ID を指定します。
+{シーズン ID}には`s`で始まる8文字のシーズンID、または`ss`で始まる10文字のシーズンIDを指定します。
 
 ## ヘッダ
 
