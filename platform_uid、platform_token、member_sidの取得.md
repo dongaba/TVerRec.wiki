@@ -42,7 +42,7 @@ platform_uid、platform_token、member_sidの取得方法には以下の2つが�
 
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/4c8c946e-583e-4949-a291-2470b1b6cc24)
 
-7. ペイロードタブを開く
+7. `ペイロード`タブを開く
 
     すると`クエリ文字列パラメータ`の箇所にplatform_uidとplatform_token(member_sid取得時は`member_sid`)が表示されます。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/25537d66-07af-4d74-9b79-6c08135b7581)
