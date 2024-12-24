@@ -25,7 +25,7 @@ platform_uid、platform_token、member_sidの取得方法には以下の2つが�
     すると以下のようなウィンドウが開きます。(ブラウザの画面が分割されてそこに表示されることもあります)
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/9e61093d-859b-4eb0-a57c-709a2f8db0bb)
 
-3. `ネットワークタブ`を開く
+3. `ネットワーク`タブを開く
 
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/daabd565-aa4f-42a6-9a9e-c2dab549c86a)
 
