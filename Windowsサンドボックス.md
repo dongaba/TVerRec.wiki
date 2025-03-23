@@ -44,11 +44,9 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
 ## TVerRecのWindowsサンドボックスでの動作手順
 
 1. TVerRecフォルダ配下の`resources\wsb`フォルダを開く
-
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/f78079f4-0669-4588-a42a-b9462cd8eb16)
 
 2. `TVerRec.wsb`を開く
-
     以下のようなウィンドウが開きます。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/dc3f7fbf-205e-45b3-b662-6292a3b6fff1)
 
@@ -64,12 +62,10 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/1301968e-f5f0-46c9-9c59-9e5d30f6ae31)
 
 3. サンドボックスの起動完了を待機
-
     デスクトップに`PowerShellインストール`と`日本語化`のショートカットが出てきたらサンドボックスの起動完了です。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/26023b5f-de3e-48e6-9f9b-422aa3135ace)
 
 4. PowerShellをインストール
-
     サンドボックス環境はまっさらのWindowsのため、PowerShellCoreがインストールされていません。
     デスクトップ上の`PowerShellインストール`を実行することで、PowerShellCoreをインストールすることができます。(その時点の最新のPowerShellCoreがインストールされます。)
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/2efa7fe7-090d-41aa-9fbb-b2f60da5b32b)
@@ -86,7 +82,6 @@ TVerRecで標準で用意しているWindowsサンドボックスの構成ファ
 
 
 5. TVerRecの起動
-
     開いたフォルダの`TVerRec`をダブルクリックして実行します。以降の操作はホストPC上でのTVeRecと同様です。
     ![image](https://github.com/dongaba/TVerRec/assets/83079591/fcf100ce-cd30-4d5e-93e4-3663c415c813)
 
