@@ -8,15 +8,6 @@ CMは入っていないため気に入った番組を配信終了後も残して
 - **TVerRecはWindows PowerShellをサポートしません。PowerShell Coreでご利用ください。**
 - TVerRecはPowerShell CoreをインストールしたWindows/Mac/Linuxで動作します。
 
-## Windows GUI 版の動作イメージ
-
-![GUIMain](https://github.com/user-attachments/assets/35d6e486-094a-4e7d-84fb-e8cdf88fbeb0)
-![GUISetting](https://github.com/user-attachments/assets/1e53fcd8-55db-4429-9064-66cb4facbe30)
-
-## Windows CUI 版の動作イメージ
-
-![CUI](https://github.com/user-attachments/assets/728d618b-43ab-43fb-a4df-02108ca2e4fd)
-
 ## 主な機能
 
 各機能の詳細は[主な機能](https://github.com/dongaba/TVerRec/wiki/%E4%B8%BB%E3%81%AA%E6%A9%9F%E8%83%BD)を参照してください。
@@ -36,3 +27,12 @@ CMは入っていないため気に入った番組を配信終了後も残して
 13. Windows環境のみGUIも利用可能です。
 14. 曜日時間帯別にダウンロードの実行可否を指定可能です。
 15. Geo IPチェック回避としてProxyサーバを指定可能です。ProxyはGeo IPチェックの回避のみ使用されます。
+
+## Windows GUI 版の動作イメージ
+
+![GUIMain](https://github.com/user-attachments/assets/35d6e486-094a-4e7d-84fb-e8cdf88fbeb0)
+![GUISetting](https://github.com/user-attachments/assets/1e53fcd8-55db-4429-9064-66cb4facbe30)
+
+## Windows CUI 版の動作イメージ
+
+![CUI](https://github.com/user-attachments/assets/728d618b-43ab-43fb-a4df-02108ca2e4fd)
