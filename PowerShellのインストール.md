@@ -4,7 +4,7 @@ PowerShell の詳細については[こちら](https://learn.microsoft.com/ja-jp
 
 ## PowerShell のインストール方法
 
-- Windows 環境で PowerShell Core がインストールされていない場合は、TVerRec が自動的に PowerShell Core をインストールします。
+- Windows 環境で PowerShell Core がインストールされていない場合は、TVerRec の起動用バッチが winget を使った PowerShell Core のインストールを案内します。(確認後にインストールされます。winget が使えない場合は、先にアプリインストーラーの導入が必要です)
   - 手動で PowerShell Core を[インストールする方法](https://learn.microsoft.com/ja-jp/powershell/scripting/install/installing-powershell-on-windows)もあります。
 - MacOS への PoweShell Core のインストールは[こちらを参照](https://learn.microsoft.com/ja-jp/powershell/scripting/install/installing-powershell-on-macos)ください。
 - Linux への PoweShell Core のインストールは[こちらを参照](https://learn.microsoft.com/ja-jp/powershell/scripting/install/installing-powershell-on-linux)ください。

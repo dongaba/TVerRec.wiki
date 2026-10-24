@@ -11,6 +11,8 @@ GET
 
 `https://platform-api.tver.jp/service/api/v1/callHome`
 
+※2026年時点でv1は空のresultを返すため、TVerRec(v3.4.9以降)は`https://platform-api.tver.jp/service/api/v2/callHome`を使用しています。以下の内容はv1時点のものです。
+
 ##ヘッダ
 
 | パラメータ           | 値  | 備考 |

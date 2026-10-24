@@ -10,13 +10,12 @@
   - [[platform_uid、platform_token、member_sidの取得]]
 - [[ダウンロード対象番組の設定]]
 - [[ダウンロード対象外番組の設定]]
-- [[高度な設定]]
 - [[Dockerコンテナ]]
 - [[Windowsサンドボックス]]
 
 <details>
 
-<summary> [[TVerAPIリファレンス]] </summary>
+<summary> [[TVer APIリファレンス]] </summary>
 
 - API の種別による分類
   - トークンが不要な API
