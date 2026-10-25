@@ -12,6 +12,8 @@ GET
 
 `https://service-api.tver.jp/api/v1/callEpisodeRanking`
 
+※`platform-api.tver.jp`の同名API(`https://platform-api.tver.jp/service/api/v1/callEpisodeRanking`)にも、`platform_uid`と`platform_token`をクエリに付ければ同じ内容でアクセスできます。トークンなしでは使用できません。
+
 ## ヘッダ
 
 | パラメータ           | 値  | 備考 |
@@ -25,7 +27,7 @@ GET
 ## サンプルコード
 
     $headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
-    $headers.Add("x-tver-platform-type", " web")
+    $headers.Add("x-tver-platform-type", "web")
     $response = Invoke-RestMethod 'https://service-api.tver.jp/api/v1/callEpisodeRanking' -Method 'GET' -Headers $headers
     $response | ConvertTo-Json
 
