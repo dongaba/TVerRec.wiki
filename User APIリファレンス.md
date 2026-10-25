@@ -24,16 +24,18 @@ TVer の Web サイトが、ユーザーごとの情報(お気に入り、視聴
 
 配列は先頭の1要素のみ、長い文字列は省略して掲載しています。
 
-    {
-        "components": [
-            {
-                "componentID": "billboard.",
-                "contents": [],
-                "label": "BILLBOARD",
-                "type": "billboard"
-            }
-        ]
-    }
+```json
+{
+    "components": [
+        {
+            "componentID": "billboard.",
+            "contents": [],
+            "label": "BILLBOARD",
+            "type": "billboard"
+        }
+    ]
+}
+```
 
 </details>
 
@@ -44,10 +46,12 @@ TVer の Web サイトが、ユーザーごとの情報(お気に入り、視聴
 
 配列は先頭の1要素のみ、長い文字列は省略して掲載しています。
 
-    {
-        "channels": [],
-        "total_favorite_count": 0
-    }
+```json
+{
+    "channels": [],
+    "total_favorite_count": 0
+}
+```
 
 </details>
 
