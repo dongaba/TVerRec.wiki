@@ -25,7 +25,7 @@ GET
 ## サンプルコード
 
     $headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
-    $headers.Add("x-tver-platform-type", " web")
+    $headers.Add("x-tver-platform-type", "web")
     $response = Invoke-RestMethod 'https://service-api.tver.jp/api/v1/callSearchFilter' -Method 'GET' -Headers $headers
     $response | ConvertTo-Json
 

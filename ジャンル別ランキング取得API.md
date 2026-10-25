@@ -1,7 +1,7 @@
 ## 概要
 
 https://tver.jp/ranking にアクセスした際に表示されるコンテンツを取得することが可能。  
-現状では 30 件のデータが返却される。  
+現状では、ジャンルごとに 50 件のデータが返却される。  
 エンドポイントを変えることでジャンルごとのランキングを取得可能。  
 基本的にページに表示されるコンテンツの全てが取得可能。
 
@@ -12,6 +12,8 @@ GET
 ## エンドポイント
 
 `https://service-api.tver.jp/api/v1/callEpisodeRankingDetail/{ジャンル}`
+
+※`platform-api.tver.jp`の同名API(`https://platform-api.tver.jp/service/api/v1/callEpisodeRankingDetail`)にも、`platform_uid`と`platform_token`をクエリに付ければ同じ内容でアクセスできます。トークンなしでは使用できません。
 
 エンドポイントの{ジャンル}には以下のジャンルを指定できます。
 
@@ -37,7 +39,7 @@ GET
 ## サンプルコード
 
     $headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
-    $headers.Add("x-tver-platform-type", " web")
+    $headers.Add("x-tver-platform-type", "web")
     $response = Invoke-RestMethod 'https://service-api.tver.jp/api/v1/callEpisodeRankingDetail/drama' -Method 'GET' -Headers $headers
     $response | ConvertTo-Json
 

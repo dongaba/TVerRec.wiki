@@ -9,7 +9,9 @@ GET
 
 ## エンドポイント
 
-`https://platform-api.tver.jp/service/api/v1/callKeywordSearch`
+`https://platform-api.tver.jp/service/api/v2/callKeywordSearch`
+
+※`v1/callKeywordSearch`も動作し、同じ形式の結果が返ります(TVerRecは`v2`を使用)。
 
 ##ヘッダ
 
@@ -22,14 +24,14 @@ GET
 | パラメータ       | 値               | 備考                                 |
 | ---------------- | ---------------- | ------------------------------------ |
 | platform_uid     | {platform_uid}   | トークン取得 API で取得した UID      |
-| toplatform_token | {platform_token} | トークン取得 API で取得したトークン  |
+| platform_token   | {platform_token} | トークン取得 API で取得したトークン  |
 | keyword          | 任意の値         | 検索辞書の用語は検索結果の精度が高め |
 
 ## サンプルコード
 
     $headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
-    $headers.Add("x-tver-platform-type", " web")
-    $response = Invoke-RestMethod 'https://platform-api.tver.jp/service/api/v1/callKeywordSearch?platform_uid=ab41d3b879c0464d82b50f08f4001bb5d51a&platform_token=n0ts0n8ybf0vlouyp3ld8q0mk67jgfzvt811tp0t' -Method 'GET' -Headers $headers
+    $headers.Add("x-tver-platform-type", "web")
+    $response = Invoke-RestMethod 'https://platform-api.tver.jp/service/api/v2/callKeywordSearch?keyword=%E3%83%89%E3%83%A9%E3%83%9E&platform_uid=ab41d3b879c0464d82b50f08f4001bb5d51a&platform_token=n0ts0n8ybf0vlouyp3ld8q0mk67jgfzvt811tp0t' -Method 'GET' -Headers $headers
     $response | ConvertTo-Json
 
 ## レスポンス

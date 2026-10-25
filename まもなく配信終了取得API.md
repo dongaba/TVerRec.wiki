@@ -13,6 +13,8 @@ GET
 
 `https://service-api.tver.jp/api/v1/callEnderDetail/{ジャンル}`
 
+※`platform-api.tver.jp`の同名API(`https://platform-api.tver.jp/service/api/v1/callEnderDetail`)にも、`platform_uid`と`platform_token`をクエリに付ければ同じ内容でアクセスできます。トークンなしでは使用できません。
+
 エンドポイントの{ジャンル}には以下のジャンルを指定できます。
 
 | ジャンル               | {ジャンル}に入れる文字列 | 備考 |
@@ -38,7 +40,7 @@ GET
 ## サンプルコード
 
     $headers = New-Object "System.Collections.Generic.Dictionary[[String],[String]]"
-    $headers.Add("x-tver-platform-type", " web")
+    $headers.Add("x-tver-platform-type", "web")
     $response = Invoke-RestMethod 'https://service-api.tver.jp/api/v1/callEnderDetail/all' -Method 'GET' -Headers $headers
     $response | ConvertTo-Json
 
