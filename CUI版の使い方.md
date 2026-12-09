@@ -98,5 +98,7 @@ Windows 環境での説明が主体となっていますが、CUI での実行�
 ## Linux/MacOS での実行方法
 
 基本的には Windows と同じです。上記の Windows 用の説明の`win/*.cmd`は`unix/*.sh`に読み替えて実行してください。
-`ffmpeg`と`youtube-dl`が自動的にダウンロードされない場合は、`ffmpeg`と`youtube-dl`を`bin`ディレクトリに配置してください。
+`ffmpeg`・`ffprobe`と`yt-dlp`が自動的にダウンロードされない場合は、手動で配置してください。
+配置先は、`bin`ディレクトリの下の、OSとCPUのアーキテクチャごとのディレクトリです(例: `bin/macos-arm64`、`bin/macos-x64`、`bin/linux-x64`、`bin/linux-arm64`。Windowsは`bin\windows-x64`、`bin\windows-arm64`)。
+`bin`の直下に置いた場合も、次の起動時に自動的にこのディレクトリへ引き継がれ、`bin`の直下からは削除されます。
 実行権限の付与を忘れずに行いましょう。
